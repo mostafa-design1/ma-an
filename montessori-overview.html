@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview of Montessori Education | Ma'an Academy</title>
+  <meta name="description" content="How our homeschool Montessori co-op supports children in learning at their own pace, with hands-on materials and a love of discovery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ov-page{ background:#fdfcfb; }
+    .ov-hero{
+      padding: 170px 20px 70px;
+      text-align:center;
+      background: linear-gradient(180deg,#e4f6fc 0%, #fdfcfb 100%);
+    }
+    .ov-hero .label{
+      display:inline-block; padding:8px 16px; border-radius:999px;
+      background:#fff; border:1px solid #e6e6e6; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#1a7a9e;
+    }
+    .ov-hero h1{ font-size:clamp(36px,5.5vw,62px); line-height:1.08; margin:18px 0 16px; color:var(--secondary); letter-spacing:-.03em; }
+    .ov-hero h1 em{ font-family:"Playfair Display",serif; font-style:italic; font-weight:600; color:#1a7a9e; }
+    .ov-hero p{ max-width:760px; margin:0 auto; font-size:18px; line-height:1.8; color:#5f6f70; }
+    .ov-wrap{ max-width:1150px; margin:0 auto; padding:0 20px 80px; }
+
+    .ov-intro{
+      background:#fff; border:1px solid #eee; border-radius:24px; padding:36px 36px 34px;
+      margin-top:-10px; box-shadow:0 18px 45px rgba(0,0,0,.05); display:grid; grid-template-columns:1.2fr .8fr; gap:30px; align-items:center;
+    }
+    .ov-intro h2{ font-size:28px; margin:0 0 12px; color:var(--secondary); line-height:1.3; }
+    .ov-intro p{ color:#5f6f70; line-height:1.8; margin:0; font-size:16px; }
+    .ov-intro .ov-badge{ background:#f6f4f0; border-radius:18px; padding:22px; text-align:center; }
+    .ov-intro .ov-badge b{ font-size:42px; display:block; color:var(--secondary); line-height:1; }
+    .ov-intro .ov-badge span{ display:block; margin-top:6px; font-size:14px; font-weight:700; color:#6b7a7b; }
+
+    .ov-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:28px; }
+    .ov-card{
+      background:#fff; border:1px solid #eee; border-radius:22px; padding:28px 24px;
+      transition:.35s; position:relative; overflow:hidden;
+    }
+    .ov-card::before{ content:""; position:absolute; top:0; left:0; right:0; height:5px; }
+    .ov-card:nth-child(1)::before{ background:#4aa8c9; }
+    .ov-card:nth-child(2)::before{ background:#e89aab; }
+    .ov-card:nth-child(3)::before{ background:#7bc8b8; }
+    .ov-card:hover{ transform:translateY(-8px); box-shadow:0 26px 50px rgba(23,50,52,.13); }
+    .ov-card .icon{ width:52px; height:52px; border-radius:16px; display:grid; place-items:center; font-size:24px; margin-bottom:14px; }
+    .ov-card:nth-child(1) .icon{ background:#e4f6fc; }
+    .ov-card:nth-child(2) .icon{ background:#f9eff1; }
+    .ov-card:nth-child(3) .icon{ background:#e0f7f8; }
+    .ov-card h3{ font-size:20px; margin:0 0 10px; color:var(--secondary); }
+    .ov-card p, .ov-card li{ font-size:15px; line-height:1.75; color:#5f6f70; }
+    .ov-card p{ margin:0; }
+    .ov-card ul{ margin:14px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:8px; }
+    .ov-card ul li{ padding-left:24px; position:relative; }
+    .ov-card ul li::before{ content:"✓"; position:absolute; left:0; top:1px; width:17px; height:17px; border-radius:50%; background:#e0f7f8; color:#1e7a6e; display:grid; place-items:center; font-size:11px; font-weight:800; }
+
+    .ov-quote{
+      margin-top:28px; background:#173234; color:#fff; border-radius:24px; padding:38px 36px; display:grid; grid-template-columns:70px 1fr; gap:20px; align-items:start;
+    }
+    .ov-quote .qmark{ font-family:"Playfair Display",serif; font-size:90px; line-height:.7; color:#7bc8b8; }
+    .ov-quote blockquote{ margin:0; font-family:"Playfair Display",serif; font-size:21px; line-height:1.65; font-style:italic; }
+    .ov-quote cite{ display:block; margin-top:16px; font-family:"Inter",sans-serif; font-style:normal; font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#a8d8c8; }
+
+    .ov-primary{
+      margin-top:28px; display:grid; grid-template-columns:1fr 1fr; gap:0; background:#fff; border:1px solid #eee; border-radius:24px; overflow:hidden; box-shadow:0 18px 45px rgba(0,0,0,.05);
+    }
+    .ov-primary .img{ min-height:340px; background:url("gallery/p4.jpeg") center/cover no-repeat; }
+    .ov-primary .txt{ padding:36px 34px; }
+    .ov-primary .txt .pill{ display:inline-block; padding:7px 12px; border-radius:999px; background:#eff0fa; color:#5b5fa8; font-size:13px; font-weight:700; }
+    .ov-primary h2{ font-size:30px; line-height:1.25; margin:14px 0 14px; color:var(--secondary); }
+    .ov-primary p{ color:#5f6f70; line-height:1.8; font-size:15.5px; margin:0 0 14px; }
+    .ov-cta{ margin-top:28px; text-align:center; background:#f6f4f0; border-radius:22px; padding:32px 20px; }
+    .ov-cta h3{ font-size:24px; margin:0 0 8px; color:var(--secondary); }
+    .ov-cta p{ color:#6b7a7b; margin:0 0 18px; }
+    .ov-btn{ display:inline-block; padding:14px 24px; border-radius:12px; background:#173234; color:#fff; text-decoration:none; font-weight:700; }
+    .ov-btn.ghost{ background:#fff; color:#173234; border:1px solid #ddd; margin-left:10px; }
+
+    @media(max-width:900px){
+      .ov-intro, .ov-grid, .ov-primary{ grid-template-columns:1fr; }
+      .ov-primary .img{ min-height:240px; }
+      .ov-quote{ grid-template-columns:1fr; padding:28px 24px; }
+    }
+  </style>
+</head>
+<body class="ov-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Ma'an Academy home">
+        <span class="brand-mark"><img src="maanLogo.webp" alt="Ma'an Academy" width="100" height="100"></span>
+      </a>
+      <button class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      <nav id="mainNav" class="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="programs2.html">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="donate.html">Support Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="ov-hero">
+      <span class="label">Overview of Montessori Education</span>
+      <h1>Children learn best<br>when they <em>love to discover.</em></h1>
+      <p>How our homeschool Montessori co-op supports children in learning at their own pace, with hands-on materials and a love of discovery.</p>
+    </section>
+
+    <div class="ov-wrap">
+      <section class="ov-intro">
+        <div>
+          <h2>Every child has a natural desire to learn and grow.</h2>
+          <p>Dr. Maria Montessori's educational philosophy is based on the belief that children have a natural desire to learn and grow. She developed a system of education that gives children the freedom and support they need to reach their full potential.</p>
+        </div>
+        <div class="ov-badge">
+          <b>100+</b>
+          <span>Years of Montessori<br>practice around the world</span>
+        </div>
+      </section>
+
+      <section class="ov-grid">
+        <article class="ov-card">
+          <div class="icon">🧩</div>
+          <h3>The Prepared Environment</h3>
+          <p>A key part of Montessori education is the prepared environment: a carefully designed space filled with materials and activities that match children's developmental needs. It is built to foster independence, concentration, and problem-solving skills.</p>
+        </article>
+
+        <article class="ov-card">
+          <div class="icon">👩‍🏫</div>
+          <h3>The Role of the Teacher</h3>
+          <p>The teacher in a Montessori learning environment is a facilitator and guide. They do not lecture or regularly give direct instruction to the whole class. Instead, they observe each child and provide the materials and support needed to learn at their own pace.</p>
+        </article>
+
+        <article class="ov-card">
+          <div class="icon">🌱</div>
+          <h3>The Benefits of Montessori Education</h3>
+          <p>Montessori education has been shown to have many benefits for children, including:</p>
+          <ul>
+            <li>Increased independence and self-confidence</li>
+            <li>Enhanced social and emotional development</li>
+            <li>Improved academic achievement</li>
+            <li>Increased creativity and problem-solving skills</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="ov-quote">
+        <div class="qmark">“</div>
+        <div>
+          <blockquote>The little child's first movements were instinctive. Now, he acts consciously and voluntarily, and with this comes an awakening of his spirit.... Conscious will is a power which develops with use and activity. We must aim at cultivating the will.... Its development is a slow process that evolves through a continuous activity in relationship with the environment.</blockquote>
+          <cite>Dr. Maria Montessori — The Absorbent Mind</cite>
+        </div>
+      </section>
+
+      <section class="ov-primary">
+        <div class="img" role="img" aria-label="Montessori Primary classroom"></div>
+        <div class="txt">
+          <span class="pill">Ages 3 to 6 • Primary Program</span>
+          <h2>Learning together,<br>at every age.</h2>
+          <p>Multi-age grouping lets students build strong connections with their peers, encourages collaborative learning, and allows older children to reinforce their knowledge by guiding younger ones. Being part of the community in the learning environment is considered just as essential to a child's development as the academic materials.</p>
+          <p>The learning environment is filled with Maria Montessori's didactic materials along with teacher-prepared materials. Each work is crafted with attention to detail and has a specific learning purpose.</p>
+          <p>The materials increase in complexity and build new skills on those already mastered, which helps children develop a sense of order, coordination, concentration, and independence. Starting with simple concepts and moving into abstraction as they progress, children experience and discover knowledge rather than passively receiving it.</p>
+          <p>Children have the freedom to move within their environment. They choose what to work with, where to work, and who to work with. This freedom allows natural social interactions to unfold, offering real learning opportunities instead of scripted scenarios.</p>
+        </div>
+      </section>
+
+      <section class="ov-cta">
+        <h3>The goal? Intrinsic motivation and a love of learning.</h3>
+        <p>A love of learning that will serve children in the future, when they take their place as the leaders of our community, our country, and our world.</p>
+        <a class="ov-btn" href="programs2.html">Explore Our Programs →</a>
+        <a class="ov-btn ghost" href="gallery.html">See The Gallery</a>
+      </section>
+    </div>
+  </main>
+
+  <iframe class="site-footer-frame" src="footer.html" title="Site Footer" scrolling="no"></iframe>
+  <a class="email-float" href="mailto:queries@maanacademy.org" aria-label="Email Ma'an Academy">Email Us</a>
+  <script src="script.js" defer></script>
+</body>
+</html>

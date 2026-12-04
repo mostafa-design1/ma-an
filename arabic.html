@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arabic Language | Ma'an Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    .arabic-hero{text-align:center; padding:40px 0 10px;}
+    .arabic-hero h1{font-size:48px;}
+    .arabic-hero h1 span{color:#2b8fa5;}
+    .arabic-grid{display:grid; grid-template-columns:1fr 1fr; gap:32px; padding:30px 20px 80px; max-width:1100px; margin:0 auto;}
+    .arabic-card{background:#fff; border:1px solid #E6E8EC; border-radius:20px; overflow:hidden;}
+    .arabic-card-head{background:#f4f8f9; padding:24px; border-bottom:1px solid #eee;}
+    .arabic-card-body{padding:24px;}
+    .arabic-list{list-style:none; padding:0; margin:16px 0;}
+    .arabic-list li{margin:8px 0; padding-left:20px; position:relative;}
+    .arabic-list li::before{content:"✓"; position:absolute; left:0; color:#2b8fa5; font-weight:800;}
+    .meta{display:flex; gap:8px; flex-wrap:wrap; margin:12px 0;}
+    .meta span{background:#eef6f7; padding:5px 10px; border-radius:20px; font-size:11px; font-weight:700;}
+    .enroll{display:block; text-align:center; background:#0f2e33; color:#fff; padding:14px; border-radius:12px; text-decoration:none; font-weight:700; margin-top:20px;}
+    @media(max-width:900px){.arabic-grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+
+  <!-- نفس الهيدر بتاعك بالظبط عشان ميبوظش -->
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Ma'an Academy Learning Center home">
+        <span class="brand-mark"><img src="maanLogo.webp" alt="Ma'an Academy Learning Center logo" width="100" height="100"></span>
+      </a>
+      <input class="menu-toggle" type="checkbox" id="menuToggle" tabindex="-1">
+      <button class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      <nav id="mainNav" class="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="nav-cta">Support Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="arabic-hero container">
+      <span class="eyebrow dark">ARABIC LANGUAGE PROGRAM</span>
+      <h1>Arabic <span>Language</span></h1>
+      <p>Choose the track that fits your family - After School for daily immersion, or Weekend for flexible learning.</p>
+    </section>
+
+    <section class="arabic-grid">
+      <div class="arabic-card">
+        <div class="arabic-card-head">
+          <span class="eyebrow" style="font-size:11px; color:#2b8fa5; font-weight:700;">MONDAY - THURSDAY • 4PM - 6PM</span>
+          <h2>After School</h2>
+          <p style="margin:0; opacity:.7; font-size:14px;">Daily Arabic immersion after regular school hours.</p>
+        </div>
+        <div class="arabic-card-body">
+          <div class="meta"><span>Age 5-14</span><span>Fusha + Conversation</span><span>Small Groups</span></div>
+          <ul class="arabic-list">
+            <li>Reading & Writing - from letters to sentences</li>
+            <li>Quranic Arabic vocabulary</li>
+            <li>Speaking practice with native teachers</li>
+            <li>Homework help & Islamic Adab</li>
+          </ul>
+          <a href="contact.html" class="enroll">Enroll in After School</a>
+        </div>
+      </div>
+
+      <div class="arabic-card">
+        <div class="arabic-card-head">
+          <span class="eyebrow" style="font-size:11px; color:#2b8fa5; font-weight:700;">SATURDAY - SUNDAY • 9AM - 1PM</span>
+          <h2>Weekend School</h2>
+          <p style="margin:0; opacity:.7; font-size:14px;">Intensive weekend program for busy families.</p>
+        </div>
+        <div class="arabic-card-body">
+          <div class="meta"><span>Age 5-16</span><span>Beginner to Advanced</span><span>2 Days / Week</span></div>
+          <ul class="arabic-list">
+            <li>Intensive reading & Tajweed basics</li>
+            <li>Fun activities, stories & games in Arabic</li>
+            <li>Writing & dictation mastery</li>
+            <li>Monthly assessment & certificate</li>
+          </ul>
+          <a href="contact.html" class="enroll">Enroll in Weekend</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<iframe id="iframe1" src="footer.html" width="100%" height="350px" frameborder="0" scrolling="no"></iframe>
+  <a class="email-float" href="mailto:queries@maanacademy.org" aria-label="Email Ma'an Academy">Email Us</a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

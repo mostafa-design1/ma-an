@@ -1,361 +1,270 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Islamic Studies</title>
-
-    <style>
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f5ef;
-            color: #4f5f58;
-        }
-
-        .page {
-            width: min(950px, 92%);
-            margin: 45px auto;
-        }
-
-
-        /* =========================
-           HERO
-        ========================= */
-
-        .hero {
-            padding: 55px;
-
-            background: #eef1e8;
-
-            border-radius: 18px;
-
-            text-align: center;
-        }
-
-        .label {
-            font-size: 10px;
-            letter-spacing: 2px;
-
-            color: #a18b55;
-        }
-
-        .hero h1 {
-            margin-top: 12px;
-
-            font-size: 46px;
-
-            color: #536b5e;
-        }
-
-        .hero p {
-            max-width: 560px;
-
-            margin: 15px auto 0;
-
-            color: #888;
-
-            font-size: 14px;
-            line-height: 1.8;
-        }
-
-        .hero-symbol {
-            width: 75px;
-            height: 75px;
-
-            margin: 28px auto 0;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            background: #fff;
-
-            border-radius: 12px;
-
-            color: #a18b55;
-
-            font-size: 38px;
-
-            box-shadow: 0 8px 25px rgba(0,0,0,.06);
-        }
-
-
-        /* =========================
-           TOPICS
-        ========================= */
-
-        .topics {
-            padding: 55px 0 30px;
-        }
-
-        .heading {
-            margin-bottom: 25px;
-        }
-
-        .heading h2 {
-            margin-top: 8px;
-
-            font-size: 27px;
-
-            color: #536b5e;
-        }
-
-        .heading p {
-            margin-top: 7px;
-
-            font-size: 13px;
-
-            color: #999;
-        }
-
-
-        /* =========================
-           TOPIC LIST
-        ========================= */
-
-        .topic-list {
-            display: grid;
-
-            grid-template-columns: repeat(3, 1fr);
-
-            gap: 15px;
-        }
-
-        .topic {
-            padding: 25px;
-
-            background: #fff;
-
-            border-radius: 14px;
-
-            border: 1px solid #e7e5dc;
-        }
-
-        .number {
-            font-size: 12px;
-
-            color: #a18b55;
-        }
-
-        .topic h3 {
-            margin-top: 12px;
-
-            font-size: 17px;
-
-            color: #536b5e;
-        }
-
-        .topic p {
-            margin-top: 8px;
-
-            font-size: 12px;
-
-            line-height: 1.7;
-
-            color: #999;
-        }
-
-
-        /* =========================
-           QUOTE
-        ========================= */
-
-        .message {
-            margin-top: 20px;
-
-            padding: 28px 30px;
-
-            background: #536b5e;
-
-            border-radius: 14px;
-
-            color: white;
-        }
-
-        .message span {
-            font-size: 22px;
-            color: #d7c99d;
-        }
-
-        .message h2 {
-            margin-top: 8px;
-
-            font-size: 20px;
-
-            font-weight: normal;
-        }
-
-        .message p {
-            margin-top: 7px;
-
-            font-size: 12px;
-
-            opacity: .75;
-        }
-
-
-        /* =========================
-           RESPONSIVE
-        ========================= */
-
-        @media (max-width: 700px) {
-
-            .hero {
-                padding: 40px 25px;
-            }
-
-            .hero h1 {
-                font-size: 36px;
-            }
-
-            .topic-list {
-                grid-template-columns: 1fr;
-            }
-
-        }
-
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Islamic Studies | Ma'an Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Islamic Studies Page - 3 Colors Only */
+  .islamic-hero{
+    padding: clamp(170px, 18vw, 230px) 0 clamp(80px, 10vw, 120px);
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(135deg, #c8929b, #5bc5e9);
+    position: relative;
+    overflow: hidden;
+  }
+  .islamic-hero::after{
+    content:"";
+    position:absolute;
+    width:420px; height:420px;
+    right:-140px; bottom:-220px;
+    border-radius:50%;
+    background: rgba(255,255,255,.15);
+  }
+  .islamic-hero h1{
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 1;
+    letter-spacing: -.06em;
+    margin: 15px 0 25px;
+  }
+  .islamic-hero h1 span{ color: #21b7c4; }
+  .islamic-hero p{
+    max-width: 650px;
+    margin: 0 auto;
+    color: rgba(255,255,255,.9);
+    font-size: 1.05rem;
+    line-height: 1.8;
+  }
+
+  .islamic-main{
+    padding: clamp(72px, 9vw, 128px) 0;
+    background: #fff;
+  }
+  .islamic-grid{
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: clamp(40px, 6vw, 80px);
+    align-items: center;
+  }
+  .islamic-copy h2{
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+    line-height: 1.03;
+    color: #21b7c4;
+    margin: 15px 0 24px;
+    letter-spacing: -.04em;
+  }
+  .islamic-copy h2 span{ color: #c8929b; }
+  .islamic-copy p{
+    color: #000;
+    line-height: 1.9;
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+  }
+  .islamic-copy .lead{
+    font-size: 21px;
+    color: #000;
+    font-weight: 600;
+  }
+
+  .islamic-card{
+    padding: clamp(28px, 4vw, 44px);
+    background: linear-gradient(135deg, #c8929b, #5bc5e9);
+    border-radius: 24px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 18px 40px rgba(200,146,155,.25);
+  }
+  .islamic-card .arabic{
+    font-family: "Amiri", serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 2;
+    direction: rtl;
+    margin-bottom: 16px;
+  }
+  .islamic-card span{
+    display: block;
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: .9;
+    margin-bottom: 18px;
+  }
+  .islamic-card p{
+    font-style: italic;
+    line-height: 1.8;
+    opacity: .95;
+  }
+
+  .islamic-values{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+  }
+  .islamic-value{
+    padding: 28px 24px;
+    border-radius: 24px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    text-align: center;
+    transition: transform .3s;
+  }
+  .islamic-value:hover{ transform: translateY(-6px); }
+  .islamic-value:nth-child(1){ border-top: 5px solid #5bc5e9; }
+  .islamic-value:nth-child(2){ border-top: 5px solid #c8929b; }
+  .islamic-value:nth-child(3){ border-top: 5px solid #21b7c4; }
+  .islamic-value b{
+    display: grid;
+    place-items: center;
+    width: 52px; height: 52px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #5bc5e9;
+    color: #fff;
+    font-size: 20px;
+  }
+  .islamic-value:nth-child(2) b{ background: #c8929b; }
+  .islamic-value:nth-child(3) b{ background: #21b7c4; }
+  .islamic-value h3{
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 8px;
+  }
+  .islamic-value p{
+    font-size: 15px;
+    line-height: 1.7;
+    color: #000;
+    opacity: .75;
+  }
+
+  .islamic-cta{
+    padding: clamp(72px, 9vw, 128px) 0;
+    text-align: center;
+    color: #fff;
+    background: #000;
+  }
+  .islamic-cta h2{
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    letter-spacing: -.06em;
+    margin: 12px auto 20px;
+    max-width: 800px;
+  }
+  .islamic-cta h2 span{ color: #c8929b; }
+  .islamic-cta p{
+    max-width: 560px;
+    margin: 0 auto 30px;
+    color: rgba(255,255,255,.7);
+  }
+
+  @media (max-width: 950px){
+    .islamic-grid{ grid-template-columns: 1fr; }
+    .islamic-values{ grid-template-columns: 1fr; }
+  }
+</style>
 </head>
-
 <body>
 
-    <main class="page">
+<a class="skip-link" href="#main">Skip to content</a>
 
+<!-- HEADER - نفس هيدر الموقع -->
+<header class="site-header scrolled">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="logo.png" alt="Ma'an Academy"></span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="quran.html">The Qur'an</a>
+      <a href="islamic-studies.html" aria-current="page">Islamic Studies</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="nav-cta">Enroll Now</a>
+    </nav>
+  </div>
+</header>
 
-        <!-- HERO -->
+<main id="main">
+  <!-- HERO -->
+  <section class="islamic-hero">
+    <div class="container">
+      <span class="eyebrow" style="color:#fff; background: rgba(255,255,255,.15); padding:6px 14px; border-radius:999px;">MA'AN ACADEMY</span>
+      <h1>Islamic <span>Studies</span></h1>
+      <p>Central to everything we do at Ma'an.</p>
+    </div>
+  </section>
 
-        <section class="hero">
+  <!-- MAIN CONTENT - كلامك زي ما هو -->
+  <section class="islamic-main">
+    <div class="container">
+      <div class="islamic-grid">
+        <div class="islamic-copy">
+          <span class="eyebrow dark">OUR FAITH • OUR FOUNDATION</span>
+          <h2>Know Allah, <br>from an <span>early age</span></h2>
+          <p class="lead">Islamic Studies is central to everything we do at Ma'an.</p>
+          <p>We believe children should come to know Allah and their faith from an early age, while their hearts are young and open.</p>
+          <p>Building this personal connection nurtures a natural love for Allah and helps protect and strengthen the child's fitrah, their innate disposition toward faith.</p>
+          <a href="contact.html" class="btn secondary" style="margin-top:10px;">Enroll Your Child →</a>
+        </div>
 
-            <span class="label">
-               ******
-            </span>
+        <div class="islamic-card">
+          <div class="arabic">فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا</div>
+          <span>Surah Ar-Rum • 30:30</span>
+          <p>"The natural disposition of Allah upon which He created mankind."</p>
+        </div>
+      </div>
 
-            <h1>
-                Islamic Studies
-            </h1>
+      <!-- 3 VALUES -->
+      <div class="islamic-values">
+        <div class="islamic-value">
+          <b>♥</b>
+          <h3>Love for Allah</h3>
+          <p>We nurture a personal, loving connection with Allah — not fear, but love and trust.</p>
+        </div>
+        <div class="islamic-value">
+          <b>◐</b>
+          <h3>Young Hearts</h3>
+          <p>We start early, while hearts are young and open, so faith grows naturally.</p>
+        </div>
+        <div class="islamic-value">
+          <b>✦</b>
+          <h3>Protecting Fitrah</h3>
+          <p>We protect and strengthen the child's innate fitrah — their natural disposition toward faith.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <p>
-                A simple learning journey that helps children
-                discover Islamic values, stories, manners,
-                and everyday teachings.
-            </p>
+  <!-- CTA -->
+  <section class="islamic-cta">
+    <div class="container">
+      <span class="eyebrow" style="color:#c8929b;">JOIN MA'AN</span>
+      <h2>Grow faith, <span>protect fitrah</span></h2>
+      <p>Give your child a faith that starts with love and lasts a lifetime.</p>
+      <div class="actions" style="justify-content:center;">
+        <a href="contact.html" class="btn primary">Book a Tour</a>
+        <a href="quran.html" class="btn ghost">The Qur'an</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-            <div class="hero-symbol">
-                ☪
-            </div>
+<!-- FOOTER - نفس فوتر الموقع -->
+<iframe src="footer.html" class="site-footer-frame" title="Footer"></iframe>
 
-        </section>
+<a href="mailto:info@maanacademy.com" class="email-float">Email Us</a>
 
-
-        <!-- TOPICS -->
-
-        <section class="topics">
-
-            <div class="heading">
-
-                <span class="label">
-                    WHAT WE LEARN
-                </span>
-
-                <h2>
-                    Discover Islamic Knowledge
-                </h2>
-
-                <p>
-                    Simple lessons designed to make learning meaningful and enjoyable.
-                </p>
-
-            </div>
-
-
-            <div class="topic-list">
-
-
-                <article class="topic">
-
-                    <span class="number">
-                        01
-                    </span>
-
-                    <h3>
-                        Islamic Values
-                    </h3>
-
-                    <p>
-                        Learn about honesty, kindness,
-                        patience, respect and helping others.
-                    </p>
-
-                </article>
-
-
-                <article class="topic">
-
-                    <span class="number">
-                        02
-                    </span>
-
-                    <h3>
-                        Stories of the Prophets
-                    </h3>
-
-                    <p>
-                        Discover inspiring stories and
-                        important lessons from the Prophets.
-                    </p>
-
-                </article>
-
-
-                <article class="topic">
-
-                    <span class="number">
-                        03
-                    </span>
-
-                    <h3>
-                        Islamic Manners
-                    </h3>
-
-                    <p>
-                        Explore beautiful manners and
-                        how to practice them every day.
-                    </p>
-
-                </article>
-
-
-            </div>
-
-
-            <!-- MESSAGE -->
-
-            <div class="message">
-
-                <span>✦</span>
-
-                <h2>
-                    Learn Islam. Live the Values.
-                </h2>
-
-                <p>
-                    Building knowledge, character and understanding.
-                </p>
-
-            </div>
-
-        </section>
-<iframe id="iframe1" src="footer.html" width="100%" height="350px" frameborder="0" scrolling="no"></iframe>
-    </main>
-
+<script>
+  window.addEventListener('scroll', () => {
+    document.querySelector('.site-header').classList.toggle('scrolled', window.scrollY > 10);
+  });
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('visible')), { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
 </body>
 </html>

@@ -251,7 +251,7 @@ button, label { cursor: pointer; }
 .academic-card img { width: 100%; height: 100%; border-radius: var(--radius); object-fit: cover; }
 .about-content blockquote { margin: 42px 0; padding: 28px 32px; color: var(--white); background: var(--secondary); border-left: 4px solid var(--primary); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 1.15rem; font-weight: 600; line-height: 1.7; }
 .about-content blockquote cite { display: block; margin-top: 12px; color: var(--white); font-size: .8rem; font-style: normal; opacity: .9; }
-.about-closing { padding: var(--pad) 0; text-align: center; color: var(--white); background: var(--ink); }
+.about-closing { padding: var(--pad) 0; text-align: center; color: var(--white); background: var(--teal); }
 .about-closing h2 { max-width: 800px; margin: 12px auto 20px; font-size: clamp(2.6rem, 6vw, 5.5rem); letter-spacing: -.06em; }
 .about-closing h2 span { color: var(--primary); }
 .about-closing p { max-width: 600px; margin: 0 auto 32px; color: rgba(255,255,255,.78); }
@@ -312,7 +312,7 @@ a.contact-info-item:hover { transform: translateX(5px); box-shadow: var(--shadow
 .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(15,42,46,.4); }
 .form-group input:focus, .form-group select:focus, .form-group textarea:focus { background: var(--white); border-color: var(--primary); box-shadow: 0 0 0 4px rgba(91,197,233,.12); }
 .form-submit { width: 100%; margin-top: 5px; cursor: pointer; }
-.contact-cta { padding: var(--pad) 0; text-align: center; color: var(--white); background: var(--ink); }
+.contact-cta { padding: var(--pad) 0; text-align: center; color: var(--white); background: var(--secondary); }
 .contact-cta h2 { max-width: 800px; margin: 15px auto 18px; font-size: clamp(2.5rem, 6vw, 5rem); letter-spacing: -.06em; }
 .contact-cta p { max-width: 560px; margin: 0 auto 30px; color: rgba(255,255,255,.68); }
 

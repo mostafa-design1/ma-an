@@ -283,19 +283,6 @@ button, label { cursor: pointer; }
 .programs-detail.two-cols .prog-cta { margin-top: auto; padding-top: 12px; align-self: flex-start; }
 
 /* CONTACT PAGE */
-a{text-decoration:none;color:inherit}
-.container{max-width:1200px;margin:auto;padding:0 20px}
-.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
-.btn{display:inline-block;padding:14px 24px;border-radius:12px;background:var(--teal);color:#fff;font-weight:700;border:0;cursor:pointer}
-.btn:hover{background:var(--rose)}
-/* Header */
-.site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.nav-wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.brand img{width:58px;height:58px;object-fit:contain}
-.nav{display:flex;gap:28px;align-items:center;font-weight:600;font-size:.95rem}
-.nav-cta{background:var(--blue);color:#fff!important;padding:10px 18px;border-radius:10px}
-.menu-toggle,.menu-btn{display:none}
-/* Hero */
 .contact-page-hero{padding:100px 0 70px;color:#fff;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(3,3,3,.55)),url("contact-bg.png") center/cover no-repeat}
 .contact-page-hero h1{font-size:clamp(3rem,7vw,5.5rem);line-height:.98;letter-spacing:-.04em;margin:12px 0 16px}
 .contact-page-hero h1 span{color:var(--blue)}

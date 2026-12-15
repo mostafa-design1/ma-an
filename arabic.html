@@ -7,63 +7,101 @@
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <style>
-    .arabic-hero{text-align:center; padding:40px 0 10px;}
-    .arabic-hero h1{font-size:48px;}
-    .arabic-hero h1 span{color:#2b8fa5;}
-    .arabic-grid{display:grid; grid-template-columns:1fr 1fr; gap:32px; padding:30px 20px 80px; max-width:1100px; margin:0 auto;}
-    .arabic-card{background:#fff; border:1px solid #E6E8EC; border-radius:20px; overflow:hidden;}
-    .arabic-card-head{background:#f4f8f9; padding:24px; border-bottom:1px solid #eee;}
+    :root{
+      --primary:#5bc5e9;
+      --secondary:#c8929b;
+      --teal:#2abcc2;
+      --dark:#0f2e33;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:'Inter',sans-serif; color:#222; background:#fff;}
+
+    /* ===== HERO زي الصورة بالظبط - الهيدر فوق الصورة ===== */
+    .hero-section{
+      position:relative;
+      min-height:640px;
+      background:url('15s.jpg') center/cover no-repeat;
+      display:flex; flex-direction:column;
+    }
+    .hero-section::before{
+      content:""; position:absolute; inset:0;
+      background:linear-gradient(to right, rgba(15,46,51,.65), rgba(15,46,51,.25));
+    }
+
+    .hero-content{position:relative; z-index:2; flex:1; display:flex; align-items:center;}
+    .hero-content .eyebrow{font-size:12px; letter-spacing:3px; font-weight:800; color:var(--teal); text-transform:uppercase;}
+    .hero-content h1{color:#fff; font-size:68px; line-height:1.05; margin:16px 0 20px; font-weight:800;}
+    .hero-content h1 span{color:var(--primary); display:block;}
+    .hero-content p{color:#fff; opacity:.9; font-size:17px; line-height:1.6; max-width:580px; margin:0;}
+
+    /* الكروت */
+    .arabic-grid{display:grid; grid-template-columns:1fr 1fr; gap:32px; padding:50px 20px 80px; max-width:1100px; margin:0 auto;}
+    .arabic-card{background:#fff; border:1px solid #E6E8EC; border-radius:20px; overflow:hidden; box-shadow:0 5px 20px rgba(0,0,0,.04);}
+    .arabic-card-head{background:#eaf7fb; padding:24px; border-bottom:1px solid #eee;}
+    .arabic-card:nth-child(2) .arabic-card-head{background:#fdf2f3;}
     .arabic-card-body{padding:24px;}
     .arabic-list{list-style:none; padding:0; margin:16px 0;}
     .arabic-list li{margin:8px 0; padding-left:20px; position:relative;}
-    .arabic-list li::before{content:"✓"; position:absolute; left:0; color:#2b8fa5; font-weight:800;}
+    .arabic-list li::before{content:"✓"; position:absolute; left:0; color:var(--teal); font-weight:800;}
     .meta{display:flex; gap:8px; flex-wrap:wrap; margin:12px 0;}
-    .meta span{background:#eef6f7; padding:5px 10px; border-radius:20px; font-size:11px; font-weight:700;}
-    .enroll{display:block; text-align:center; background:#0f2e33; color:#fff; padding:14px; border-radius:12px; text-decoration:none; font-weight:700; margin-top:20px;}
-    @media(max-width:900px){.arabic-grid{grid-template-columns:1fr;}}
+    .meta span{background:#eaf7fb; padding:5px 10px; border-radius:20px; font-size:11px; font-weight:700;}
+    .arabic-card:nth-child(2) .meta span{background:#fdf2f3;}
+    .enroll{display:block; text-align:center; background:var(--teal); color:#fff; padding:14px; border-radius:12px; text-decoration:none; font-weight:700; margin-top:20px;}
+    .enroll:hover{background:var(--primary);}
+    @media(max-width:900px){
+      .arabic-grid{grid-template-columns:1fr;}
+      .nav{display:none !important;}
+      .menu-btn{display:block; background:#fff; border:0; padding:10px; border-radius:8px;}
+      .hero-content h1{font-size:42px;}
+      .hero-section{min-height:520px;}
+    }
   </style>
 </head>
 <body>
 
-  <!-- نفس الهيدر بتاعك بالظبط عشان ميبوظش -->
-  <header class="site-header" id="header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html" aria-label="Ma'an Academy Learning Center home">
-        <span class="brand-mark"><img src="maanLogo.webp" alt="Ma'an Academy Learning Center logo" width="100" height="100"></span>
-      </a>
-      <input class="menu-toggle" type="checkbox" id="menuToggle" tabindex="-1">
-      <button class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
-      <nav id="mainNav" class="nav" aria-label="Main navigation">
-        <a href="about.html">About</a>
-        <a href="programs.html">Programs</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
-        <a href="donate.html" class="nav-cta">Support Us</a>
-      </nav>
+  <!-- HERO + HEADER فوق الصورة -->
+  <section class="hero-section">
+    <header class="site-header" id="header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><img src="maanLogo.webp" alt="Ma'an Academy logo"></span>
+        </a>
+        <input class="menu-toggle" type="checkbox" id="menuToggle">
+        <button class="menu-btn" type="button">☰</button>
+        <nav id="mainNav" class="nav">
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a href="donate.html" class="nav-cta">Support Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero-content">
+      <div class="container">
+        <span class="eyebrow">About Ma'an Academy</span>
+        <h1>Learning Arabic.<span>Growing Together.</span></h1>
+
+      </div>
     </div>
-  </header>
+  </section>
 
   <main>
-    <section class="arabic-hero container">
-      <span class="eyebrow dark">ARABIC LANGUAGE PROGRAM</span>
-      <h1>Arabic <span>Language</span></h1>
-      <p>Choose the track that fits your family - After School for daily immersion, or Weekend for flexible learning.</p>
-    </section>
-
     <section class="arabic-grid">
       <div class="arabic-card">
         <div class="arabic-card-head">
-          <span class="eyebrow" style="font-size:11px; color:#2b8fa5; font-weight:700;">MONDAY - THURSDAY • 4PM - 6PM</span>
+          <span class="eyebrow" style="font-size:11px; color:var(--teal);">MONDAY & WEDNESDAY • 5PM - 7PM</span>
           <h2>After School</h2>
-          <p style="margin:0; opacity:.7; font-size:14px;">Daily Arabic immersion after regular school hours.</p>
+          <p style="margin:0; opacity:.7; font-size:14px;">Arabic immersion after regular school hours.</p>
         </div>
         <div class="arabic-card-body">
-          <div class="meta"><span>Age 5-14</span><span>Fusha + Conversation</span><span>Small Groups</span></div>
+          <div class="meta"><span>Age 4-10</span><span>Fusha + Conversation</span><span>Small Groups</span></div>
           <ul class="arabic-list">
-            <li>Reading & Writing - from letters to sentences</li>
-            <li>Quranic Arabic vocabulary</li>
+            <li>Reading and writing from letters to sentences</li>
             <li>Speaking practice with native teachers</li>
-            <li>Homework help & Islamic Adab</li>
+            <li>Fun activities, stories & games in Arabic</li>
+            <li>Quran</li>
           </ul>
           <a href="contact.html" class="enroll">Enroll in After School</a>
         </div>
@@ -71,82 +109,82 @@
 
       <div class="arabic-card">
         <div class="arabic-card-head">
-          <span class="eyebrow" style="font-size:11px; color:#2b8fa5; font-weight:700;">SATURDAY - SUNDAY • 9AM - 1PM</span>
+          <span class="eyebrow" style="font-size:11px; color:var(--secondary);">WEEKEND • 11AM - 1PM</span>
           <h2>Weekend School</h2>
-          <p style="margin:0; opacity:.7; font-size:14px;">Intensive weekend program for busy families.</p>
+          <p style="margin:0; opacity:.7; font-size:14px;">Weekend program for busy families.</p>
         </div>
         <div class="arabic-card-body">
-          <div class="meta"><span>Age 5-16</span><span>Beginner to Advanced</span><span>2 Days / Week</span></div>
+          <div class="meta"><span>Age 4-10</span><span>Beginner to Advanced</span><span>Small Groups</span></div>
           <ul class="arabic-list">
-            <li>Intensive reading & Tajweed basics</li>
+            <li>Reading and writing from letters to sentences</li>
+            <li>Speaking practice with native teachers</li>
             <li>Fun activities, stories & games in Arabic</li>
-            <li>Writing & dictation mastery</li>
-            <li>Monthly assessment & certificate</li>
+            <li>Quran</li>
           </ul>
           <a href="contact.html" class="enroll">Enroll in Weekend</a>
         </div>
       </div>
     </section>
   </main>
- <section>
-    
-  <div class="pg-footer">
-    <div class="footer">
-      <div class="footer-content">
-        <div class="footer-content-column">
-          <div class="footer-logo">
-            <a class="footer-logo-link" href="index.html" target="_blank">
-              <img src="maanLogo.webp" alt="LOGO" style="width:100%;max-width:200px;filter:drop-shadow(5px 5px 5px #222);">
-            </a>
+
+  <section>
+    <div class="pg-footer">
+      <div class="footer">
+        <div class="footer-content">
+          <div class="footer-content-column">
+            <div class="footer-logo">
+              <a class="footer-logo-link" href="index.html" target="_blank">
+                <img src="maanLogo.webp" alt="LOGO" style="width:100%;max-width:200px;filter:drop-shadow(5px 5px 5px #222);">
+              </a>
+            </div>
+          </div>
+          <div class="footer-content-column">
+            <div class="footer-menu">
+              <h2 class="footer-menu-name">About us</h2>
+              <ul class="footer-menu-list">
+                <li><a>Ma'an Academy non-profit institution.<br><br><hr style="width:200px;"><br></a></li>
+                <li style="font-size:0.80rem;"><a href="mailto:queries@maanacademy.org">queries@maanacademy.org</a></li>
+                <li style="font-size:1rem;"><a href="https://www.instagram.com/maan.academy/" target="_blank">@maan.academy</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-content-column">
+            <div class="footer-menu">
+              <h2 class="footer-menu-name">Quick Links</h2>
+              <ul class="footer-menu-list">
+                <li><a target="_blank" href="index.html">Home</a></li>
+                <li><a target="_blank" href="programs2.html">Our Programs</a></li>
+                <li><a target="_blank" href="donate.html">Register</a></li>
+                <li><a target="_blank" href="about.html">About Us</a></li>
+                <li><a target="_blank" href="contact.html">Contact Us</a></li>
+                <li><a target="_blank" href="donate.html">School Donations</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-content-column">
+            <div class="footer-call-to-action">
+              <h2 class="footer-call-to-action-title">Let's Chat</h2>
+              <p class="footer-call-to-action-description">Have a support question?</p>
+              <a class="footer-call-to-action-button" href="contact.html" target="_blank">Get in Touch</a>
+            </div>
+            <div class="footer-call-to-action">
+              <h2 class="footer-call-to-action-title">You Can Call Us</h2>
+              <p class="footer-call-to-action-link-wrapper" style="font-size:1rem;"><a href="tel:+813-994-9994">+813-994-9994</a></p>
+            </div>
           </div>
         </div>
-        <div class="footer-content-column">
-          <div class="footer-menu">
-            <h2 class="footer-menu-name">About us</h2>
-            <ul class="footer-menu-list">
-              <li><a>Ma'an Academy non-profit institution.<br><br><hr style="width:200px;"><br></a></li>
-              <li style="font-size:0.80rem;"><a href="mailto:queries@maanacademy.org">queries@maanacademy.org</a></li>
-              <li style="font-size:1rem;"><a href="https://www.instagram.com/maan.academy/" target="_blank">@maan.academy</a></li>
-            </ul>
+        <div class="footer-copyright">
+          <div class="footer-copyright-wrapper">
+            <p class="footer-copyright-text">
+              <a class="footer-copyright-link" href="#">
+                <span>© 2026 Ma'an Academy Learning Center. All rights reserved.</span>
+                <span>Created by Mostafa Design Company</span>
+              </a>
+            </p>
           </div>
-        </div>
-        <div class="footer-content-column">
-          <div class="footer-menu">
-            <h2 class="footer-menu-name">Quick Links</h2>
-            <ul class="footer-menu-list">
-              <li><a target="_blank" href="index.html">Home</a></li>
-              <li><a target="_blank" href="programs2.html">Our Programs</a></li>
-              <li><a target="_blank" href="donate.html">Register</a></li>
-              <li><a target="_blank" href="about.html">About Us</a></li>
-              <li><a target="_blank" href="contact.html">Contact Us</a></li>
-              <li><a target="_blank" href="donate.html">School Donations</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="footer-content-column">
-          <div class="footer-call-to-action">
-            <h2 class="footer-call-to-action-title">Let's Chat</h2>
-            <p class="footer-call-to-action-description">Have a support question?</p>
-            <a class="footer-call-to-action-button" href="contact.html" target="_blank">Get in Touch</a>
-          </div>
-          <div class="footer-call-to-action">
-            <h2 class="footer-call-to-action-title">You Can Call Us</h2>
-            <p class="footer-call-to-action-link-wrapper" style="font-size:1rem;"><a href="tel:+813-994-9994">+813-994-9994</a></p>
-          </div>
-        </div>
-      </div>
-      <div class="footer-copyright">
-        <div class="footer-copyright-wrapper">
-          <p class="footer-copyright-text">
-            <a class="footer-copyright-link" href="#">
-              <span>© 2026 Ma'an Academy Learning Center. All rights reserved.</span>
-              <span>Created by Mostafa Design Company</span>
-            </a>
-          </p>
         </div>
       </div>
     </div>
-  </div>
   </section>
   <a class="email-float" href="mailto:queries@maanacademy.org" aria-label="Email Ma'an Academy">Email Us</a>
   <script src="script.js" defer></script>

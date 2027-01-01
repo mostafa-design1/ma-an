@@ -262,7 +262,7 @@ position:relative;
 padding:clamp(140px,18vw,200px) 0 clamp(70px,10vw,100px);
 color:var(--white);
 text-align:center;
-background:url("imgs/prog-bg.png") center/cover no-repeat!important;
+background:url("prog-bg.png") center/cover no-repeat!important;
 overflow:hidden;
 }
 .page-hero h1{font-size:clamp(40px,6vw,70px);line-height:1.05;letter-spacing:-1px;}

@@ -261,13 +261,12 @@ button, label { cursor: pointer; }
 position:relative;
 padding:clamp(140px,18vw,200px) 0 clamp(70px,10vw,100px);
 color:var(--white);
-text-align:center;
 background:url("prog-bg.png") center/cover no-repeat!important;
 overflow:hidden;
 }
 .page-hero h1{font-size:clamp(40px,6vw,70px);line-height:1.05;letter-spacing:-1px;}
 .page-hero h1 span{color:var(--secondary);}
-.page-hero p{margin:15px auto 0;color:rgba(255,255,255,.85);max-width:620px;font-size:clamp(15px,1.5vw,18px);line-height:1.7;}
+.page-hero p{margin:15px auto 0;color:rgba(255,255,255,.85);max-width:620px;font-size:clamp1(5px,1.5vw,18px);line-height:1.7;}
 .programs-detail{padding:var(--pad) 0;display:grid;gap:clamp(24px,4vw,40px);}
 
 @media(max-width:768px){
